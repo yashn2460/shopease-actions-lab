@@ -1,4 +1,4 @@
-name: python-setup-testing-dev
+name: ShopEase CI Pipeline -Lab 3
 on:
   push:
     branches:
