@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   test:
-    if: false # <-- Add this line to disable the job
+    if: true # <-- Add this line to disable the job
     runs-on: ubuntu-latest
     steps:
       - name: Check out code
