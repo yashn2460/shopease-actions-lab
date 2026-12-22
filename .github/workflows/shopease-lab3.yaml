@@ -1,3 +1,4 @@
+name: python-setup-testing-dev
 on:
   push:
     branches:
